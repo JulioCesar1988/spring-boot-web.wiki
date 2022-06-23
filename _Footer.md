@@ -1,0 +1,1 @@
+![](https://prod-ripcut-delivery.disney-plus.net/v1/variant/disney/3B2577E5AEC44926F32E0EF80F089F8CC8637B20F17C1F24B9B8171E816D227E/scale?width=1200&aspectRatio=1.78&format=jpeg)
